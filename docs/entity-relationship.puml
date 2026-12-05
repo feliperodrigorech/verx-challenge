@@ -1,0 +1,18 @@
+@startuml "Entity Relationship"
+
+entity "Transactions" as transactions {
+  * id: int <<key>>
+  --
+  debit: decimal
+  credit: decimal
+  createdDateTime: datetime
+}
+
+entity "BalanceSummary" as balanceSummary {
+  * id: int <<key>>
+  --
+  balance: decimal
+  transactionDate: datetime
+}
+
+@enduml
