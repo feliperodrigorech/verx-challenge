@@ -1,6 +1,21 @@
 @API_HostAddress = http://localhost:5062
 
-GET {{API_HostAddress}}/weatherforecast/
+###Consulta do balanço
+GET {{API_HostAddress}}/api/BalanceSummary/
 Accept: application/json
 
-###
+### Enviar dados de débito
+POST {{API_HostAddress}}/api/TransactionDebit/
+Content-Type: application/json
+
+{
+  "debit": 150.00
+}
+
+### Enviar dados de crédito
+POST {{API_HostAddress}}/api/TransactionCredit/
+Content-Type: application/json
+
+{
+  "credit": 150.00
+}

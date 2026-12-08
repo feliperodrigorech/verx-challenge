@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Balance Summary,16781,423,4,32472,1357.88,0.006%,51.80344,23.49,8.60,464.3
+Transaction Credit,1574,2349,242,62501,4943.69,2.414%,4.51114,0.45,0.98,101.1
+Transaction Debit,1568,2092,207,59079,4035.64,1.913%,4.61665,0.45,0.99,99.2
+TOTAL,19923,707,4,62501,2279.79,0.346%,56.92611,22.62,9.90,406.8

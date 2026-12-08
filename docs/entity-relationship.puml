@@ -13,6 +13,7 @@ entity "BalanceSummary" as balanceSummary {
   --
   balance: decimal
   transactionDate: datetime
+  modifiedDateTime: datetime
 }
 
 @enduml
